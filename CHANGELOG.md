@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Docs: benchmark chart, comparison with other libraries, npm install instructions. No code changes.
+
 ## 0.2.0
 
 First public release.

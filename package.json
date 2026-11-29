@@ -1,6 +1,6 @@
 {
   "name": "expo-contacts-batch",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Batched device address book writes for Expo: create, update and remove many contacts per native transaction (iOS CNSaveRequest, Android applyBatch).",
   "main": "index.js",
   "types": "index.d.ts",
