@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="232" viewBox="0 0 760 232" role="img" aria-labelledby="t d">
+<title id="t">Bulk contact writes: expo-contacts vs expo-contacts-batch</title>
+<desc id="d">iOS simulator, create about 12,700 contacts: expo-contacts over 15 minutes, expo-contacts-batch 43 seconds. Android emulator, remove about 11,300 contacts: expo-contacts about 11 minutes, expo-contacts-batch 75 seconds.</desc>
+<style>
+  text { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  .title { font-size:17px; font-weight:600; } .note { font-size:12.5px; } .leg { font-size:13px; }
+  .grp { font-size:14px; font-weight:600; } .sub { font-size:12.5px; } .axis { font-size:12px; }
+  .val { font-size:13.5px; font-weight:600; } .val2 { font-size:13px; } .sp { font-weight:600; }
+  .grid { stroke-width:1; }
+  .title, .leg, .grp, .val { fill:#1f2328; }
+  .note, .sub, .axis, .val2 { fill:#59636e; }
+  .grid { stroke:#d8dee4; }
+  .fast { fill:#257de0; } .sp { fill:#1f2328; } .slow { fill:#b9c0c8; }
+  @media (prefers-color-scheme: dark) {
+    .title, .leg, .grp, .val { fill:#e6edf3; }
+    .note, .sub, .axis, .val2 { fill:#9198a1; }
+    .grid { stroke:#30363d; }
+    .fast { fill:#4493f8; } .sp { fill:#e6edf3; } .slow { fill:#4a525c; }
+  }
+</style>
+<text class="title" x="0" y="22">Time to finish a bulk write</text>
+<rect class="fast" x="0" y="33" width="12" height="12" rx="3"/><text class="leg" x="18" y="44">expo-contacts-batch</text>
+<rect class="slow" x="170" y="33" width="12" height="12" rx="3"/><text class="leg" x="188" y="44">expo-contacts</text>
+<line class="grid" x1="200.0" y1="64" x2="200.0" y2="202"/>
+<text class="axis" x="200.0" y="220" text-anchor="middle">0</text>
+<line class="grid" x1="330.0" y1="64" x2="330.0" y2="202"/>
+<text class="axis" x="330.0" y="220" text-anchor="middle">5 min</text>
+<line class="grid" x1="460.0" y1="64" x2="460.0" y2="202"/>
+<text class="axis" x="460.0" y="220" text-anchor="middle">10 min</text>
+<line class="grid" x1="590.0" y1="64" x2="590.0" y2="202"/>
+<text class="axis" x="590.0" y="220" text-anchor="middle">15 min</text>
+<text class="grp" x="186" y="90.0" text-anchor="end">iOS · create</text>
+<text class="sub" x="186" y="107.0" text-anchor="end">~12,700 contacts</text>
+<path class="slow" d="M200,72 H586.0 Q590.0,72 590.0,76 V88 Q590.0,92 586.0,92 H200 Z"/>
+<text class="val2" x="598.0" y="86">over 15 min</text>
+<path class="fast" d="M200,96 H214.6 Q218.6,96 218.6,100 V112 Q218.6,116 214.6,116 H200 Z"/>
+<text class="val" x="226.6" y="110">43 s<tspan class="sp" dx="10">over 20× faster</tspan></text>
+<text class="grp" x="186" y="166.0" text-anchor="end">Android · remove</text>
+<text class="sub" x="186" y="183.0" text-anchor="end">~11,300 contacts</text>
+<path class="slow" d="M200,148 H482.0 Q486.0,148 486.0,152 V164 Q486.0,168 482.0,168 H200 Z"/>
+<text class="val2" x="494.0" y="162">~11 min</text>
+<path class="fast" d="M200,172 H228.5 Q232.5,172 232.5,176 V188 Q232.5,192 228.5,192 H200 Z"/>
+<text class="val" x="240.5" y="186">75 s<tspan class="sp" dx="10">~9× faster</tspan></text>
+</svg>

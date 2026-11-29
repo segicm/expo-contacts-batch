@@ -16,20 +16,9 @@ Use it next to [`expo-contacts`](https://docs.expo.dev/versions/latest/sdk/conta
 | iOS simulator: remove all | ~1.6 s per contact once backlogged | **46 s** |
 | Android emulator (API 34): remove ~11,300 | ~17/s (~11 min) | **75 s** |
 
-```mermaid
----
-config:
-  xyChart:
-    height: 320
----
-xychart-beta horizontal
-  title "Time to finish (seconds, lower is better)"
-  x-axis ["iOS create ~12.7k: expo-contacts", "iOS create ~12.7k: batch", "Android remove ~11.3k: expo-contacts", "Android remove ~11.3k: batch"]
-  y-axis "seconds" 0 --> 950
-  bar [900, 43, 660, 75]
-```
-
-The `expo-contacts` iOS bar is a lower bound (the run took over 15 minutes).
+<p align="center">
+  <img src="https://raw.githubusercontent.com/segicm/expo-contacts-batch/main/docs/benchmark.svg" alt="Bulk write time: iOS create ~12,700 contacts takes over 15 min with expo-contacts vs 43 s with expo-contacts-batch; Android remove ~11,300 contacts takes ~11 min vs 75 s" width="760">
+</p>
 
 On an idle address book a single write takes ~10 ms; the slowdown comes from the transaction rate, not the store size.
 
