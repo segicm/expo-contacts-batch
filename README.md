@@ -70,29 +70,6 @@ const onDevice = await ContactsBatch.snapshot(); // [{ id, phoneNumbers: [{ numb
 
 Hand it chunks (a few hundred contacts per call works well) rather than one giant array, so you can show progress, cancel between chunks, and save state as you go.
 
-### Falling back on older binaries
-
-`isAvailable` is `false` when the running binary was built without this package, for example an app that receives your new JS through an OTA update. Fall back to `expo-contacts` in that case:
-
-```js
-import * as ContactsBatch from 'expo-contacts-batch';
-import * as Contacts from 'expo-contacts/legacy';
-
-const add = ContactsBatch.isAvailable
-  ? (list) => ContactsBatch.addContacts(list)
-  : async (list) => {
-      const out = [];
-      for (const c of list) {
-        try {
-          out.push({ id: await Contacts.addContactAsync(c) });
-        } catch (e) {
-          out.push({ error: e.message });
-        }
-      }
-      return out;
-    };
-```
-
 ## API
 
 All functions take an array and resolve to an array **aligned with the input**. One bad record never rejects the whole call; it gets `{ error }` in its slot.
